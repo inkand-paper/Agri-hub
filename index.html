@@ -1,0 +1,496 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Agricultural Information Hub</title>
+    <meta name="description" content="Agricultural Information Hub - farming guides, crop info, pest control">
+    <meta name="keywords" content="agriculture, farming, crops, pest control, Bangladesh">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+<nav class="navbar navbar-expand-lg navbar-dark sticky-top" style="background-color: #1b4332;">
+    <div class="container">
+        <a class="navbar-brand fw-bold" href="#">AgriHub</a>
+        <button class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#nav">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="nav">
+            <ul class="navbar-nav ms-auto">
+                <li class="nav-item"><a class="nav-link" href="#home">Home</a></li>
+                <li class="nav-item"><a class="nav-link" href="#guides">Guides</a></li>
+                <li class="nav-item"><a class="nav-link" href="#crops">Crops</a></li>
+                <li class="nav-item"><a class="nav-link" href="#pest">Pest</a></li>
+                <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+            </ul>
+        </div>
+    </div>
+</nav>
+
+<!-- HERO -->
+<section id="home" class="hero text-center d-flex align-items-center justify-content-center">
+    <div class="container">
+        <h1 class="display-5 fw-bold text-white">Agricultural Information Hub</h1>
+        <p class="lead text-white">Complete resource for farmers & agriculture enthusiasts</p>
+        <a href="#guides" class="btn btn-lg mt-2 text-white" style="background-color: #2d6a4f;">Explore Guides</a>
+    </div>
+</section>
+
+<!-- FEATURES -->
+<section class="container py-5">
+    <div class="text-center mb-5">
+        <h2 class="fw-bold">Our Core Features</h2>
+        <p class="text-muted">Everything you need for smart farming</p>
+    </div>
+    <div class="row g-4">
+
+        <div class="col-md-4">
+            <div class="card feature-card text-center h-100 border-0 shadow-sm">
+                <div class="card-body">
+                    <div class="icon-box text-white mb-3" style="background-color: #2d6a4f;">🌾</div>
+                    <h5 class="fw-bold">Farming Guides</h5>
+                    <p class="text-muted">Step-by-step tutorials, modern techniques, and best practices for efficient farming.</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-md-4">
+            <div class="card feature-card text-center h-100 border-0 shadow-sm">
+                <div class="card-body">
+                    <div class="icon-box text-white mb-3" style="background-color: #40916c;">🌱</div>
+                    <h5 class="fw-bold">Crop Information</h5>
+                    <p class="text-muted">Detailed crop data including varieties, soil needs, nutrition, and uses.</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-md-4">
+            <div class="card feature-card text-center h-100 border-0 shadow-sm">
+                <div class="card-body">
+                    <div class="icon-box text-white mb-3" style="background-color: #52b788;">🐛</div>
+                    <h5 class="fw-bold">Pest Control</h5>
+                    <p class="text-muted">Integrated pest management strategies with organic and biological solutions.</p>
+                </div>
+            </div>
+        </div>
+
+    </div>
+</section>
+
+<!-- GUIDES WITH FILTER -->
+<section id="guides" class="py-5" style="background-color: #f0faf4;">
+    <div class="container">
+
+        <div class="text-center mb-5">
+            <h2 class="fw-bold">Farming Guides</h2>
+            <p class="text-muted">Learn farming practices, techniques, and methodologies</p>
+        </div>
+
+        <!-- FILTERS -->
+        <div class="row mb-4 g-3">
+            <div class="col-md-4">
+                <label class="fw-bold">Crop Type</label>
+                <select id="typeFilter" class="form-select" onchange="applyFilters()">
+                    <option value="all">All</option>
+                    <option value="grain">Grain</option>
+                    <option value="vegetable">Vegetable</option>
+                </select>
+            </div>
+            <div class="col-md-4">
+                <label class="fw-bold">Season</label>
+                <select id="seasonFilter" class="form-select" onchange="applyFilters()">
+                    <option value="all">All</option>
+                    <option value="summer">Summer</option>
+                    <option value="winter">Winter</option>
+                </select>
+            </div>
+            <div class="col-md-4">
+                <label class="fw-bold">Farming Method</label>
+                <select id="methodFilter" class="form-select" onchange="applyFilters()">
+                    <option value="all">All</option>
+                    <option value="organic">Organic</option>
+                    <option value="modern">Modern</option>
+                </select>
+            </div>
+        </div>
+
+        <!-- GUIDE CARDS -->
+        <div class="row g-4">
+
+            <div class="col-md-6 guide grain summer modern">
+                <div class="card h-100 shadow-sm">
+                    <div class="card-header text-white fw-bold" style="background-color: #2d6a4f;">🌾 Rice Farming (Modern)</div>
+                    <div class="card-body">
+                        <p><span class="badge" style="background-color:#2d6a4f;">Grain</span> <span class="badge bg-warning text-dark">Summer</span> <span class="badge" style="background-color:#40916c;">Modern</span></p>
+                        <h6>Step-by-Step:</h6>
+                        <ol>
+                            <li>Prepare wet clay soil</li>
+                            <li>Select certified high-yield seeds</li>
+                            <li>Maintain proper water level (2–5 cm)</li>
+                            <li>Apply nitrogen fertilizer</li>
+                            <li>Harvest after 120 days</li>
+                        </ol>
+                        <h6>Tips:</h6>
+                        <ul>
+                            <li>Use pest-resistant varieties</li>
+                            <li>Monitor irrigation regularly</li>
+                        </ul>
+                        <h6>Best Practices:</h6>
+                        <ul>
+                            <li>Use crop rotation</li>
+                            <li>Ensure proper drainage system</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-6 guide vegetable winter organic">
+                <div class="card h-100 shadow-sm">
+                    <div class="card-header text-white fw-bold" style="background-color: #2d6a4f;">🍅 Tomato Farming (Organic)</div>
+                    <div class="card-body">
+                        <p><span class="badge bg-danger">Vegetable</span> <span class="badge bg-primary">Winter</span> <span class="badge bg-secondary">Organic</span></p>
+                        <h6>Step-by-Step:</h6>
+                        <ol>
+                            <li>Prepare loamy soil with compost</li>
+                            <li>Plant organic seeds</li>
+                            <li>Ensure sunlight exposure</li>
+                            <li>Water regularly</li>
+                            <li>Harvest after 70–80 days</li>
+                        </ol>
+                        <h6>Tips:</h6>
+                        <ul>
+                            <li>Use natural fertilizers</li>
+                            <li>Check pests early</li>
+                        </ul>
+                        <h6>Best Practices:</h6>
+                        <ul>
+                            <li>Apply drip irrigation</li>
+                            <li>Use neem oil for pest control</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-6 guide grain winter modern">
+                <div class="card h-100 shadow-sm">
+                    <div class="card-header text-white fw-bold" style="background-color: #2d6a4f;">🌿 Wheat Farming (Modern)</div>
+                    <div class="card-body">
+                        <p><span class="badge" style="background-color:#2d6a4f;">Grain</span> <span class="badge bg-primary">Winter</span> <span class="badge" style="background-color:#40916c;">Modern</span></p>
+                        <h6>Step-by-Step:</h6>
+                        <ol>
+                            <li>Prepare well-drained soil</li>
+                            <li>Sow seeds evenly</li>
+                            <li>Apply balanced fertilizer</li>
+                            <li>Maintain irrigation schedule</li>
+                            <li>Harvest after 100 days</li>
+                        </ol>
+                        <h6>Tips:</h6>
+                        <ul>
+                            <li>Use certified seeds</li>
+                            <li>Avoid over-irrigation</li>
+                        </ul>
+                        <h6>Best Practices:</h6>
+                        <ul>
+                            <li>Use mechanized tools</li>
+                            <li>Monitor soil nutrients</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+<!-- CROPS WITH CATEGORY -->
+<section id="crops" class="py-5">
+    <div class="container">
+
+        <div class="text-center mb-5">
+            <h2 class="fw-bold">Crop Details</h2>
+            <p class="text-muted">Comprehensive crop information for better farming decisions</p>
+        </div>
+
+        <ul class="nav nav-pills justify-content-center mb-4" id="cropTabs">
+            <li class="nav-item">
+                <button class="nav-link active" onclick="showCategory('grains', this)">Grains</button>
+            </li>
+            <li class="nav-item">
+                <button class="nav-link" onclick="showCategory('fruits', this)">Fruits</button>
+            </li>
+            <li class="nav-item">
+                <button class="nav-link" onclick="showCategory('vegetables', this)">Vegetables</button>
+            </li>
+            <li class="nav-item">
+                <button class="nav-link" onclick="showCategory('cash', this)">Cash Crops</button>
+            </li>
+        </ul>
+
+        <div class="row g-4">
+
+            <div class="col-md-4 crop grains">
+                <div class="card h-100 shadow-sm">
+                    <img src="https://images.unsplash.com/photo-1500382017468-9049fed747ef?w=400" class="card-img-top crop-img" alt="Rice">
+                    <div class="card-body">
+                        <h5 class="fw-bold">Rice</h5>
+                        <p><strong>Varieties:</strong> Basmati, IRRI</p>
+                        <p><strong>Soil:</strong> Clay soil</p>
+                        <p><strong>Cultivation:</strong> Transplanting method</p>
+                        <p><strong>Harvest:</strong> 120–150 days</p>
+                        <p><strong>Nutritional Value:</strong> High carbohydrates</p>
+                        <p><strong>Uses:</strong> Staple food, rice products</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-4 crop grains">
+                <div class="card h-100 shadow-sm">
+                    <img src="https://images.unsplash.com/photo-1574323347407-f5e1ad6d020b?w=400" class="card-img-top crop-img" alt="Wheat">
+                    <div class="card-body">
+                        <h5 class="fw-bold">Wheat</h5>
+                        <p><strong>Varieties:</strong> Durum, Bread wheat</p>
+                        <p><strong>Soil:</strong> Well-drained loamy soil</p>
+                        <p><strong>Cultivation:</strong> Direct seeding</p>
+                        <p><strong>Harvest:</strong> 100–120 days</p>
+                        <p><strong>Nutritional Value:</strong> Protein, fiber</p>
+                        <p><strong>Uses:</strong> Flour, bread, pasta</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-4 crop fruits">
+                <div class="card h-100 shadow-sm">
+                    <img src="https://images.unsplash.com/photo-1550258987-190a2d41a8ba?w=400" class="card-img-top crop-img" alt="Mango">
+                    <div class="card-body">
+                        <h5 class="fw-bold">Mango</h5>
+                        <p><strong>Varieties:</strong> Himsagar, Langra</p>
+                        <p><strong>Soil:</strong> Well-drained loamy soil</p>
+                        <p><strong>Cultivation:</strong> Grafting method</p>
+                        <p><strong>Harvest:</strong> 3–5 years</p>
+                        <p><strong>Nutritional Value:</strong> Vitamin A, C</p>
+                        <p><strong>Uses:</strong> Juice, fresh fruit</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-4 crop fruits">
+                <div class="card h-100 shadow-sm">
+                    <img src="https://images.unsplash.com/photo-1571771894821-ce9b6c11b08e?w=400" class="card-img-top crop-img" alt="Banana">
+                    <div class="card-body">
+                        <h5 class="fw-bold">Banana</h5>
+                        <p><strong>Varieties:</strong> Cavendish, Sabri</p>
+                        <p><strong>Soil:</strong> Rich loamy soil</p>
+                        <p><strong>Cultivation:</strong> Sucker planting</p>
+                        <p><strong>Harvest:</strong> 9–12 months</p>
+                        <p><strong>Nutritional Value:</strong> Potassium, Vitamin B6</p>
+                        <p><strong>Uses:</strong> Fresh fruit, chips</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-4 crop vegetables">
+                <div class="card h-100 shadow-sm">
+                    <img src="https://images.unsplash.com/photo-1567306226416-28f0efdc88ce?w=400" class="card-img-top crop-img" alt="Tomato">
+                    <div class="card-body">
+                        <h5 class="fw-bold">Tomato</h5>
+                        <p><strong>Varieties:</strong> Cherry, Roma</p>
+                        <p><strong>Soil:</strong> Loamy soil</p>
+                        <p><strong>Cultivation:</strong> Seedling transplant</p>
+                        <p><strong>Harvest:</strong> 60–80 days</p>
+                        <p><strong>Nutritional Value:</strong> Vitamin C, Lycopene</p>
+                        <p><strong>Uses:</strong> Cooking, salad</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-4 crop cash">
+                <div class="card h-100 shadow-sm">
+                    <img src="https://images.unsplash.com/photo-1598514982841-7a2d2c91c9c4?w=400" class="card-img-top crop-img" alt="Jute">
+                    <div class="card-body">
+                        <h5 class="fw-bold">Jute</h5>
+                        <p><strong>Varieties:</strong> White jute, Tossa jute</p>
+                        <p><strong>Soil:</strong> Alluvial soil</p>
+                        <p><strong>Cultivation:</strong> Direct seeding</p>
+                        <p><strong>Harvest:</strong> 120 days</p>
+                        <p><strong>Nutritional Value:</strong> Fiber crop (non-edible)</p>
+                        <p><strong>Uses:</strong> Rope, bags, textiles</p>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+<!-- PEST CONTROL -->
+<section id="pest" class="py-5" style="background-color: #f0faf4;">
+    <div class="container">
+
+        <div class="text-center mb-5">
+            <h2 class="fw-bold">Pest Control Strategies (IPM)</h2>
+            <p class="text-muted">Integrated pest management for sustainable farming</p>
+        </div>
+
+        <div class="row g-4">
+
+            <div class="col-md-4">
+                <div class="card h-100 shadow-sm">
+                    <div class="card-header text-white fw-bold" style="background-color: #2d6a4f;">🛡️ Prevention</div>
+                    <div class="card-body">
+                        <p>Prevent pest infestation before it occurs.</p>
+                        <ul>
+                            <li>Use disease-resistant seeds</li>
+                            <li>Maintain proper field hygiene</li>
+                            <li>Practice crop rotation</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-4">
+                <div class="card h-100 shadow-sm">
+                    <div class="card-header text-white fw-bold" style="background-color: #40916c;">🐞 Biological Control</div>
+                    <div class="card-body">
+                        <p>Use natural enemies to control pests.</p>
+                        <ul>
+                            <li>Introduce beneficial insects (ladybugs)</li>
+                            <li>Use natural predators</li>
+                            <li>Encourage biodiversity</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-4">
+                <div class="card h-100 shadow-sm">
+                    <div class="card-header text-white fw-bold" style="background-color: #52b788;">🌿 Organic Remedies</div>
+                    <div class="card-body">
+                        <p>Apply eco-friendly pest control solutions.</p>
+                        <ul>
+                            <li>Neem oil spray</li>
+                            <li>Garlic/chili solution</li>
+                            <li>Soap water treatment</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+
+        <div class="mt-4">
+            <div class="card shadow-sm">
+                <div class="card-header text-white fw-bold" style="background-color: #1b4332;">🔍 Monitoring & Early Detection</div>
+                <div class="card-body">
+                    <ul>
+                        <li>Inspect leaves and crops regularly</li>
+                        <li>Identify pest symptoms early</li>
+                        <li>Use traps for detection</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+
+        <div class="mt-4">
+            <div class="card shadow-sm">
+                <div class="card-header text-white fw-bold" style="background-color: #1b4332;">💊 Effective Treatment</div>
+                <div class="card-body">
+                    <ul>
+                        <li>Apply treatment immediately after detection</li>
+                        <li>Use appropriate organic or biological methods</li>
+                        <li>Avoid overuse of chemicals</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+
+    </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact" class="py-5">
+    <div class="container">
+
+        <div class="text-center mb-5">
+            <h2 class="fw-bold">Contact Agricultural Experts</h2>
+            <p class="text-muted">Submit inquiries, seek farming advice, or request additional agricultural information</p>
+        </div>
+
+        <div class="row g-4">
+
+            <div class="col-md-7">
+                <div class="card shadow-sm">
+                    <div class="card-body">
+                        <form id="contactForm" novalidate>
+
+                            <div class="mb-3">
+                                <label class="form-label fw-bold">Name</label>
+                                <input type="text" class="form-control" id="nameInput" placeholder="Enter your name" required>
+                            </div>
+
+                            <div class="mb-3">
+                                <label class="form-label fw-bold">Email</label>
+                                <input type="email" class="form-control" id="emailInput" placeholder="Enter your email" required>
+                            </div>
+
+                            <div class="mb-3">
+                                <label class="form-label fw-bold">Subject / Expertise Needed</label>
+                                <select class="form-select" id="subjectInput">
+                                    <option>Crop Information</option>
+                                    <option>Pest Control Advice</option>
+                                    <option>Farming Techniques</option>
+                                    <option>Soil & Fertilizer</option>
+                                </select>
+                            </div>
+
+                            <div class="mb-3">
+                                <label class="form-label fw-bold">Message</label>
+                                <textarea class="form-control" id="msgInput" rows="4" placeholder="Write your inquiry or request"></textarea>
+                            </div>
+
+                            <div class="mb-3">
+                                <label class="form-label fw-bold">Attachment (Optional)</label>
+                                <input type="file" class="form-control" id="fileInput">
+                                <small class="text-muted">Upload images or documents if needed</small>
+                            </div>
+
+                            <button class="btn w-100 text-white" style="background-color: #1b4332;" type="button" onclick="submitForm()">Submit Request</button>
+                            <div id="formMsg" class="mt-3"></div>
+
+                        </form>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-5">
+                <div class="card shadow-sm h-100" style="border-top: 4px solid #2d6a4f;">
+                    <div class="card-body">
+                        <h5 class="fw-bold mb-3">Agricultural Extension Services</h5>
+                        <p><strong>Email:</strong> support@agrihub.com</p>
+                        <p><strong>Phone:</strong> +880-1234-567890</p>
+                        <p><strong>Office:</strong> Dhaka Agricultural Extension Center, Bangladesh</p>
+                        <hr>
+                        <h6 class="fw-bold">Working Hours</h6>
+                        <p>Sunday – Thursday: 9:00 AM – 5:00 PM</p>
+                        <h6 class="fw-bold mt-3">Quick Help</h6>
+                        <p class="text-muted">Our experts are available to provide guidance on crop management, pest control, and modern farming techniques.</p>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="text-white text-center p-3" style="background-color: #1b4332;">
+    © 2026 AgriHub — Developed by WDDF L3 B01
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+<script src="index.js"></script>
+</body>
+</html>

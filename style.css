@@ -1,0 +1,58 @@
+body {
+    font-family: Arial, sans-serif;
+}
+
+/* HERO */
+.hero {
+    height: 443px;
+    background: url('./src/bg-hero.jpg') center/cover no-repeat;
+    background-color: #1b4332; /* fallback */
+}
+
+/* CARDS */
+.card {
+    transition: 0.3s;
+}
+.card:hover {
+    transform: scale(1.03);
+}
+
+/* FEATURE CARDS */
+.feature-card {
+    transition: 0.3s;
+    border-radius: 15px;
+}
+.feature-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+}
+
+/* ICON BOX */
+.icon-box {
+    width: 70px;
+    height: 70px;
+    margin: auto;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+    font-size: 30px;
+}
+
+/* CROP IMAGES */
+.crop-img {
+    height: 180px;
+    object-fit: cover;
+}
+
+/* NAV PILLS */
+.nav-pills .nav-link {
+    border: none;
+    background: none;
+    color: #1b4332;
+    font-weight: 500;
+}
+.nav-pills .nav-link.active {
+    background-color: #1b4332;
+    color: white;
+}
